@@ -3,3 +3,9 @@ A PSP port of the critically acclaimed game: JOB HUNTING 9000 DELUHX... Made wit
 
 
 If i had any foresight, I would have included my process, but unfortanetly all I can tell you is to use rpy2psp (https://github.com/hoanglt1223/rpy2psp) if you want to do it yourself
+
+
+## KNOWN ISSUES!!
+1. Korean characters are ommitted from the game (replaced with ??). This is because of an issue with rpy2psp and how it handles fonts
+2. Emojis are black and white, again another issue with rpy2psp.
+3. Advanced effects like the wave effect and some transitions had to be removed. Guess why
