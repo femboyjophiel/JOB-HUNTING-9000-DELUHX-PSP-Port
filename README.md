@@ -1,3 +1,6 @@
+<img width="315" height="250" alt="ICON0" src="https://github.com/user-attachments/assets/8b87bd22-fe17-4667-9594-4d150ddbefef" />
+
+
 # JOB-HUNTING-9000-DELUHX-PSP-Port
 A PSP port of the critically acclaimed game: JOB HUNTING 9000 DELUHX... Made with rpy2psp and tears
 
